@@ -1,0 +1,185 @@
+{
+  "main": {
+    "id": "d9c5f6ff9cddbdb8",
+    "type": "split",
+    "children": [
+      {
+        "id": "a7786493da7b44f7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "23fea49ccca2cda5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "viva prep/Settings .py help  us configure settings to determine how shall the code run.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Settings .py help  us configure settings to determine how shall the code run"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2adbb0e4187c6e29",
+    "type": "split",
+    "children": [
+      {
+        "id": "0f5b7323c60a4b19",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4e7337490f17b471",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "02f68435f09319e6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "b8e816c76c1a1272",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "21caa118cb8a0c96",
+    "type": "split",
+    "children": [
+      {
+        "id": "c040ef0cf07ae2da",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "df5cf1dd05dfe90a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "django/URLS AND VIEWS.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for URLS AND VIEWS"
+            }
+          },
+          {
+            "id": "9ffd71546c600ed4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "django/URLS AND VIEWS.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from URLS AND VIEWS"
+            }
+          },
+          {
+            "id": "5c20e4f5ea703bf4",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b191f3d5eadc62b8",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "django/URLS AND VIEWS.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of URLS AND VIEWS"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "23fea49ccca2cda5",
+  "lastOpenFiles": [
+    "react/react/What is react.md",
+    "react/react/Setting up react package.md",
+    "react/react/React.md",
+    "django/Untitled.canvas",
+    "django/URLS AND VIEWS.md",
+    "django/things to know.md",
+    "django/starting project and app.md",
+    "django/Pasted image 20250329193501.png",
+    "django/databases.md",
+    "django/2025-04-06.md",
+    "django/Django.md"
+  ]
+}
